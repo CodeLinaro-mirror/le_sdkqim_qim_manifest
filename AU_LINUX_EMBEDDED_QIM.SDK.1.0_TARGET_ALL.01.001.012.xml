@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote fetch="https://git.codelinaro.org" name="clo" review="codelinaro.org"/>
+  <default remote="clo" revision="refs/heads/QIM.SDK.1.0"/>
+  <project dest-branch="refs/heads/im-sdk.lnx.1.0" name="clo/le/meta-qti-gst" path="poky/meta-qti-gst" revision="53e99665c24ca7922b9a55fc815ddbc42a9fa9b5" upstream="refs/heads/im-sdk.lnx.1.0"/>
+  <project dest-branch="refs/heads/im-sdk.lnx.1.0" name="clo/le/platform/vendor/qcom-opensource/gst-plugins-qti-oss" path="src/vendor/qcom/opensource/gst-plugins-qti-oss" revision="3783586a1a929e678126f2599be2bc3c10543964" upstream="refs/heads/im-sdk.lnx.1.0"/>
+  <project dest-branch="refs/heads/im-sdk.lnx.1.0" name="clo/le/platform/vendor/qcom-opensource/iot-core-oss" path="src/vendor/qcom/opensource/iot-core-oss" revision="86f97ff3c899a8efa22ca15dd91ed1bb09b15bff" upstream="refs/heads/im-sdk.lnx.1.0"/>
+  <project dest-branch="refs/heads/im-sdk.lnx.1.0" name="clo/le/sdk-tools" revision="4f02b2fbac39d2451a393fb4cb83ae042ad9db38" upstream="refs/heads/im-sdk.lnx.1.0" path="sdk-tools">
+    <linkfile dest="env_setup.sh" src="scripts/host/env_setup.sh"/>
+    <linkfile dest="README.md" src="README.md"/>
+  </project>
+</manifest>
