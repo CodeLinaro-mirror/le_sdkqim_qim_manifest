@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote fetch="https://git.codelinaro.org/clo/le" name="clo-le"/>
+  <default remote="clo-le" revision="dummy_revision" sync-c="true" sync-tags="false"/>
+  <project remote="clo-le" name="meta-qti-gst" path="layers/meta-qti-gst" revision="08984fd95b24337c74754c43a8be9d47c705677e" upstream="refs/heads/imsdk.lnx.2.0.0.r1-rel"/>
+  <project remote="clo-le" name="qcom-gstreamer" path="sources/gst-plugins-qti-oss" revision="03219e93653a22989c953c7b51fc3b3aab6a136f" upstream="refs/heads/imsdk.lnx.2.0.0.r1-rel"/>
+</manifest>
