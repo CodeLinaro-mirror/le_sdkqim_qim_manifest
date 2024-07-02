@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote fetch="https://git.codelinaro.org" name="clo" review="codelinaro.org"/>
+  <default remote="clo" revision="refs/heads/QIM.SDK.1.0"/>
+  <project name="clo/le/meta-qti-gst" path="poky/meta-qti-gst" revision="7abce62331df2ae66ea31ed02f21654a679a771f" upstream="refs/heads/im-sdk.lnx.1.0.0.r1-rel"/>
+  <project name="clo/le/platform/vendor/qcom-opensource/gst-plugins-qti-oss" path="src/vendor/qcom/opensource/gst-plugins-qti-oss" revision="bf5d19cc6973c0b2e65efc1d5ca173c158893b18" upstream="refs/heads/im-sdk.lnx.1.0.0.r1-rel"/>
+  <project name="clo/le/platform/vendor/qcom-opensource/iot-core-oss" path="src/vendor/qcom/opensource/iot-core-oss" revision="2c7442797fbd7b0bf5e7937b974812ddf3d449b8" upstream="refs/heads/im-sdk.lnx.1.0.0.r1-rel"/>
+  <project name="clo/le/sdk-tools" revision="a868d60fd0d6a5c407c191f10d607da0faa0321c" upstream="refs/heads/im-sdk.lnx.1.0.0.r1-rel" path="sdk-tools">
+    <linkfile dest="host_env_setup.sh" src="scripts/host/host_env_setup.sh"/>
+    <linkfile dest="docker_env_setup.sh" src="scripts/host/docker_env_setup.sh"/>
+    <linkfile dest="Host.md" src="Host.md"/>
+    <linkfile dest="Docker.md" src="Docker.md"/>
+  </project>
+</manifest>
